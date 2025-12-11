@@ -189,18 +189,6 @@ Comprehensive ticket analytics using Power Query, Power Pivot, and DAX for busin
 
 ---
 
-## Professional Background
-
-**Former Project Manager → Data Analyst**
-
-- Master of Arts: International Tourism Management (Grade 1.9)
-- Bachelor of Science: Banking & Finance (Second Class Honours)
-- 4+ years international project management experience
-- Specialized in data-driven decision making and business intelligence
-- Successfully transitioned from project management to data analytics
-
----
-
 ## Current Focus
 
 - Deepening Machine Learning knowledge (Classification, Regression, Clustering)
