@@ -12,7 +12,7 @@ Leipzig, Germany | International Experience: Germany, Vietnam & Singapore
 - Built 15+ interactive dashboards analyzing 250K+ data points
 - Certified in Python (PCAP, PCAD), Power BI (PL-300), and IBCS® standards
 - Currently exploring Machine Learning and Advanced Statistical Analysis
-- Former Project Manager with 4+ years of international experience
+- Former Project Manager with 6+ years of international experience
 
 ---
 
